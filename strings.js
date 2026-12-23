@@ -15,6 +15,7 @@ function draw() {
     add("circle", { cx: x2, cy: y2, r: 4.5, fill: c });
   });
 }
+draw();
 await document.fonts.ready;
 draw();
 new ResizeObserver(draw).observe(document.body);
